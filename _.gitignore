@@ -1,0 +1,19 @@
+# Personal money data: never upload your own backups or reports
+money-tracker-backup-*
+money-report-*
+*.mtbackup
+
+# Computer and editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*~
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.bak
+*.log
+node_modules/
